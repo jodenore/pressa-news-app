@@ -1,0 +1,216 @@
+.article-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid hsl(var(--border));
+  border-radius: var(--radius-md);
+  background-color: hsl(var(--surface));
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.article-card:hover,
+.article-card:focus-within {
+  border-color: hsl(var(--primary-soft));
+  box-shadow: 0 0.75rem 1.75rem hsl(var(--pressa-ink) / 0.08);
+}
+
+.article-card-media {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background-color: hsl(var(--surface-muted));
+}
+.article-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 200ms ease;
+}
+
+.article-card:hover .article-card-image {
+  transform: scale(1.025);
+}
+
+.article-category,
+.article-trending {
+  position: absolute;
+  top: 0.65rem;
+  padding: 0.3rem 0.5rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.article-category {
+  --category-color: var(--primary);
+
+  left: 0.65rem;
+  background-color: hsl(var(--category-color));
+  color: white;
+  text-transform: capitalize;
+}
+
+.article-trending {
+  right: 0.6rem;
+  background-color: hsl(var(--highlight));
+  color: hsl(var(--pressa-ink));
+}
+
+.article-category--world {
+  --category-color: var(--category-world);
+}
+
+.article-category--politics {
+  --category-color: var(--category-politics);
+}
+
+.article-category--technology {
+  --category-color: var(--category-technology);
+}
+
+.article-category--sports {
+  --category-color: var(--category-sports);
+}
+
+.article-category--business {
+  --category-color: var(--category-business);
+  color: hsl(var(--pressa-ink));
+}
+
+.article-category--science {
+  --category-color: var(--category-science);
+}
+
+.article-category--entertainment {
+  --category-color: var(--category-entertainment);
+}
+
+.article-category--health {
+  --category-color: var(--category-health);
+}
+
+/* article content */
+.article-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding: 1rem;
+}
+
+.article-card-title {
+  font-size: 1.15rem;
+  line-height: 1.25;
+}
+
+.article-card-title a {
+  color: hsl(var(--text));
+  text-decoration: none;
+}
+
+.article-card-title a:hover,
+.article-card-title a:focus {
+  color: hsl(var(--primary));
+}
+
+.article-card-description {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0;
+  color: hsl(var(--text-muted));
+  font-size: 0.9rem;
+  line-height: 1.55;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+/* footer */
+.article-card-footer {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: auto;
+  padding-top: 0.85rem;
+  border-top: 1px solid hsl(var(--border));
+}
+
+.article-card-source p {
+  overflow: hidden;
+  margin: 0;
+  color: hsl(var(--text));
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.article-card-source span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.25rem;
+  color: hsl(var(--text-muted));
+  font-size: 0.75rem;
+}
+
+.article-save-btn.btn {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border-color: hsl(var(--border));
+  color: hsl(var(--text-muted));
+}
+
+.article-save-btn.btn:hover,
+.article-save-btn.btn[aria-pressed="true"] {
+  border-color: hsl(var(--primary));
+  background-color: hsl(var(--primary));
+  color: white;
+}
+
+.topic-search.btn:hover,
+.topic-search.btn:focus,
+.topic-search.btn[aria-pressed="true"] {
+  border-color: hsl(var(--topic-text));
+  background-color: hsl(var(--topic-bg));
+  color: hsl(var(--topic-text));
+  box-shadow: 0 0 0 0.15rem hsl(var(--topic-text) / 0.18);
+}
+
+.topic-search--sport {
+  --topic-bg: 153 58% 87%;
+  --topic-text: 158 70% 26%;
+}
+
+.topic-search--technology {
+  --topic-bg: var(--periwinkle);
+  --topic-text: var(--editorial-violet);
+}
+
+.topic-search--climate {
+  --topic-bg: 186 70% 88%;
+  --topic-text: 190 75% 27%;
+}
+
+.topic-search--business {
+  --topic-bg: var(--antique-white);
+  --topic-text: 32 78% 30%;
+}
+
+.topic-search--space {
+  --topic-bg: 218 78% 90%;
+  --topic-text: 220 68% 38%;
+}
+
+.topic-search--culture {
+  --topic-bg: var(--peach-fuzz);
+  --topic-text: 347 60% 38%;
+}

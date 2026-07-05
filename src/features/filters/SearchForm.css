@@ -1,0 +1,38 @@
+.pressa-search {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.pressa-search .form-control {
+  min-width: 0;
+  border-color: hsl(var(--border));
+  background-color: hsl(var(--surface));
+  color: hsl(var(--text));
+}
+.pressa-search .form-control::placeholder {
+  color: hsl(var(--text-muted));
+}
+
+.pressa-search .form-control:focus {
+  border-color: hsl(var(--focus));
+  box-shadow: 0 0 0 0.2rem hsl(var(--focus) / 0.15);
+}
+.search-clear-btn.btn,
+.search-submit-btn.btn {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  padding: 0;
+}
+.search-submit-btn.btn {
+  border-color: hsl(var(--primary));
+  background-color: hsl(var(--primary));
+  color: white;
+}
+@media (min-width: 992px) {
+  .pressa-search {
+    max-width: 24rem;
+    margin-top: 0;
+    margin-left: auto;
+  }
+}

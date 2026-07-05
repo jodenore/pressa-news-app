@@ -1,0 +1,72 @@
+:root {
+  --soft-periwinkle: 249 100% 75%;
+  --periwinkle: 240 100% 86%;
+  --ghost-white: 248 100% 98%;
+  --antique-white: 30 100% 93%;
+  --peach-fuzz: 24 100% 87%;
+
+  --pressa-ink: 248 25% 16%;
+  --editorial-violet: 249 55% 42%;
+  --editorial-violet-hover: 249 55% 34%;
+
+  /* Typography */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-primary: "Outfit", Arial, sans-serif;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+
+  /* Article categories */
+  --category-world: 217 82% 52%;
+  --category-politics: 347 88% 58%;
+  --category-technology: 271 78% 55%;
+  --category-sports: 158 73% 38%;
+  --category-business: 36 94% 50%;
+  --category-science: 190 86% 42%;
+  --category-entertainment: 322 82% 57%;
+  --category-health: 174 76% 38%;
+}
+
+:root,
+[data-bs-theme="light"] {
+  --page-bg: var(--ghost-white);
+  --surface: 0 0% 100%;
+  --surface-muted: var(--periwinkle);
+  --surface-warm: var(--antique-white);
+
+  --text: var(--pressa-ink);
+  --text-muted: 248 10% 42%;
+  --border: 246 25% 84%;
+
+  --primary: var(--editorial-violet);
+  --primary-hover: var(--editorial-violet-hover);
+  --primary-soft: var(--soft-periwinkle);
+  --highlight: var(--peach-fuzz);
+  --focus: var(--editorial-violet);
+
+  /* Connect Pressa tokens to Bootstrap. */
+  --bs-body-bg: hsl(var(--page-bg));
+  --bs-body-color: hsl(var(--text));
+  --bs-border-color: hsl(var(--border));
+}
+
+[data-bs-theme="dark"] {
+  --page-bg: 248 22% 10%;
+  --surface: 248 20% 14%;
+  --surface-muted: 247 18% 20%;
+  --surface-warm: 24 25% 18%;
+
+  --text: var(--ghost-white);
+  --text-muted: 245 14% 70%;
+  --border: 247 16% 27%;
+
+  --primary: var(--soft-periwinkle);
+  --primary-hover: var(--periwinkle);
+  --primary-soft: 249 30% 25%;
+  --highlight: var(--peach-fuzz);
+  --focus: var(--soft-periwinkle);
+
+  --bs-body-bg: hsl(var(--page-bg));
+  --bs-body-color: hsl(var(--text));
+  --bs-border-color: hsl(var(--border));
+}
